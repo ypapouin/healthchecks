@@ -1,0 +1,16 @@
+.git
+**/.env
+**/.env.*
+**/*.sqlite*
+**/__pycache__
+
+# exact copy of .gitignore
+__pycache__/
+*.pyc
+.coverage
+.env
+.venv
+.zed
+hc.sqlite
+hc/local_settings.py
+static-collected
